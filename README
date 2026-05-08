@@ -1,0 +1,2 @@
+Install "pygame" by running `pip install pygame`
+Run game by `python game.py`
